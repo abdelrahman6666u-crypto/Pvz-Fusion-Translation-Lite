@@ -43,7 +43,7 @@ Stay away from other sources like <color=#8B0000>pvzfusion.net</color> or <color
   - Parade Float
 
 4. Level Updates
-- The legendary: Evolved: Added Solar God Transmutations, plus new evolution paths for Magnet-shroom King, Super Mecha-nut, and Dreadnought Cattail
+- The legendary: Evolved: Added Solar legendary Transmutations, plus new evolution paths for Magnet-shroom King, Super Mecha-nut, and Dreadnought Cattail
 - The legendary: Evolved — Fruit Ninja: Slice melons to damage zombies and pick modifiers for buffs
 - The legendary: Evolved — It Takes Two: Record your actions in a match and co-op alongside your past self in later matches
 - Nutris (Wall-nut Tetris): Clear rows of nuts quickly to score enough points to win
